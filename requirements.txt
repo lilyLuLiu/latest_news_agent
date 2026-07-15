@@ -1,0 +1,4 @@
+google-adk
+google-adk[extensions]
+requests
+bs4
